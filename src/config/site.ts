@@ -1,7 +1,7 @@
 // The only copy of the site's external addresses and launch values. See handoff/SPEC.md §7.
 export const SITE_URL = 'https://bombardiro.app';
 export const APP_STORE_ID = '6813968416';
-// PLACEHOLDER: the owner confirms this before launch.
+// Live since 2026-12-01. The plain id link lets Apple redirect each visitor to their own storefront.
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
 // Provider token from App Store Connect → Analytics → Acquisition → Campaigns. Empty until the owner has it.
 export const APP_STORE_PT = '';
