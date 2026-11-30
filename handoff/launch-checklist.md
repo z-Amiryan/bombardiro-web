@@ -13,7 +13,8 @@
 
 - [ ] Proofread all pages on the Vercel preview, in English, Russian and Armenian.
 - [x] Confirm the spelling Գոռ Ղազարյան on the About and Privacy pages (confirmed by the owner).
-- [ ] Set `APP_STORE_URL` in `src/config/site.ts`, and `APP_STORE_PT` if you have the provider token.
+- [x] Set `APP_STORE_URL` in `src/config/site.ts` (confirmed live on 2026-12-01: `id6813968416`).
+- [ ] Set `APP_STORE_PT` in `src/config/site.ts` if you have the provider token.
 - [ ] Set `LAST_UPDATED` in `src/config/site.ts` to today.
 - [ ] Add `bombardiro.app` and `www.bombardiro.app` in Vercel, with `www` redirecting to the apex.
 - [ ] Add the DNS records Vercel shows at your registrar.

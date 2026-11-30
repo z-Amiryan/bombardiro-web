@@ -125,7 +125,7 @@ FAQ markup: Google removed that rich result in June 2026.
 ```ts
 export const SITE_URL = 'https://bombardiro.app';
 export const APP_STORE_ID = '6813968416';
-// PLACEHOLDER: the owner confirms this before launch.
+// Live since 2026-12-01. The plain id link lets Apple redirect each visitor to their own storefront.
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
 // Provider token from App Store Connect → Analytics → Acquisition → Campaigns. Empty until the owner has it.
 export const APP_STORE_PT = '';
@@ -139,7 +139,7 @@ export const LAST_UPDATED = '2026-11-02'; // update on launch day
 `storeUrl(placement)` returns the plain URL while `APP_STORE_PT` is empty, and otherwise
 `${APP_STORE_URL}?pt=${APP_STORE_PT}&ct=site-${placement}&mt=8`. Use one placement per position, for example
 `hero`, `final`, `howto`, `words`, `guide`, `footer`, `qr`. Any QR code is an inline SVG generated at build time
-from `storeUrl('qr')`. The link returns 404 until the app is released, so exclude it from link checks.
+from `storeUrl('qr')`. The app was released on 2026-12-01, so the link resolves.
 
 **Treat the app as published. Don't add "coming soon", "launching soon" or waitlist wording anywhere.**
 

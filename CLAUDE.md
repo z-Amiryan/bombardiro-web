@@ -15,7 +15,7 @@ The public website for Bombardiro, a football party word game for iPhone and iPa
   exists in all three.
 - **Three languages, three scripts.** Latin, Cyrillic and Armenian all have to look designed, not tolerated.
 - **Truthful claims only.** `.claude/rules/copy.md` lists what must never be said.
-- **Treat the app as published.** No "coming soon" anywhere. The only placeholder is the App Store link in
+- **The app is published** (App Store, 2026-12-01). No "coming soon" anywhere. The App Store link lives only in
   `src/config/site.ts`.
 - **No third-party requests.** Links out are fine. Scripts, fonts and images all come from this site.
 - **Real screens only.** Never invent app UI.
